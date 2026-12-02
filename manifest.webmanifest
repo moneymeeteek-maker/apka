@@ -1,0 +1,10 @@
+{
+  "name": "YourCalories — for everyone",
+  "short_name": "YourCalories",
+  "description": "Dziennik żywienia od GM Studios",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d0a12",
+  "theme_color": "#100b19",
+  "icons": []
+}
